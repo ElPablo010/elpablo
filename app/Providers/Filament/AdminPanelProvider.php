@@ -20,7 +20,6 @@ use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Webgoeroe\Core\CorePlugin;
 use Webgoeroe\Core\Filament\NavigationOrder;
 use Webgoeroe\Core\Filament\Pages\ManageMenus;
-use Webgoeroe\SeoGrowth\SeoGrowthPlugin;
 
 class AdminPanelProvider extends PanelProvider
 {
@@ -54,7 +53,6 @@ class AdminPanelProvider extends PanelProvider
                 // "Vertalen met AI").
                 CorePlugin::make()->without(ManageMenus::class),
                 // Groei-module (Search Console, Analytics, leads, SEO-advies en acties).
-                SeoGrowthPlugin::make(),
             ])
             ->middleware([
                 EncryptCookies::class,

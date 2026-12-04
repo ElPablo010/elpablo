@@ -19,8 +19,7 @@
         "mallardduck/blade-lucide-icons": "^1.26",
         "simplesoftwareio/simple-qrcode": "^4.2",
         "stripe/stripe-php": "^21.2",
-        "webgoeroe/core": "^0.64",
-        "webgoeroe/seo-growth": "^0.16"
+        "webgoeroe/core": "^0.68"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -106,11 +105,6 @@
             "name": "core",
             "type": "vcs",
             "url": "https://github.com/ElPablo010/core.git"
-        },
-        {
-            "name": "seo-growth",
-            "type": "vcs",
-            "url": "https://github.com/ElPablo010/seo-growth.git"
         }
     ]
 }

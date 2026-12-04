@@ -15,7 +15,6 @@
             <directory>vendor/webgoeroe/core/tests</directory>
         </testsuite>
         <testsuite name="SeoGrowth">
-            <directory>vendor/webgoeroe/seo-growth/tests</directory>
         </testsuite>
     </testsuites>
     <source>
