@@ -9,11 +9,16 @@
     // ook de eigen formulieren uit de admin (CustomForm) komen daar vandaan.
     $formComponent = \Webgoeroe\Core\Core::formTypes()->component($formType);
 
+    // "Weergave: popup": enkel de verborgen popup, geopend door een knop of link naar #form-<id>.
+    $isPopup = ($content['form_display'] ?? 'inline') === 'popup' && \Webgoeroe\Core\Support\CustomForm::isType($formType);
     $isStacked = $layout === 'below';
     $textOrder = $layout === 'left' ? 'lg:order-2' : 'lg:order-1';
     $formOrder = $layout === 'left' ? 'lg:order-1' : 'lg:order-2';
 @endphp
 
+@if ($isPopup && $formComponent)
+    @livewire($formComponent, [...\Webgoeroe\Core\Core::formTypes()->params($formType, $content, $section), 'layout' => 'popup'])
+@else
 <x-site.sections.wrapper :content="$content" class="{{ $bg }}">
     <div class="mx-auto max-w-7xl px-4 py-24 lg:px-6">
         <div class="grid gap-12 @unless ($isStacked) lg:grid-cols-2 lg:items-start @endunless">
@@ -47,3 +52,4 @@
         </div>
     </div>
 </x-site.sections.wrapper>
+@endif

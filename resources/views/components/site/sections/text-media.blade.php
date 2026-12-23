@@ -34,7 +34,7 @@
             @if (! empty($ctas))
                 <div class="mt-8 flex flex-wrap gap-4">
                     @foreach ($ctas as $cta)
-                        <a href="{{ \Webgoeroe\Core\Support\Locale::href($cta['href'] ?? '/') }}" class="{{ $btnClass($cta['variant'] ?? 'primary') }}">{{ $cta['label'] ?? '' }}</a>
+                        <a href="{{ \Webgoeroe\Core\Support\Locale::href(\Webgoeroe\Core\Support\Url::resolveCtaHref($cta)) }}" class="{{ $btnClass($cta['variant'] ?? 'primary') }}">{{ $cta['label'] ?? '' }}</a>
                     @endforeach
                 </div>
             @endif

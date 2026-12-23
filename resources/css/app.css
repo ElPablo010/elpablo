@@ -2,6 +2,8 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+/* Formulieren en popups van de core (eigen formulieren uit de admin). */
+@source '../../vendor/webgoeroe/core/resources/views/livewire/forms/**/*.blade.php';
 
 @theme {
     /* Body — strak, leesbaar op donker */
